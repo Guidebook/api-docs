@@ -1365,6 +1365,10 @@ The Open API only supports PNG and JPEG image files.
 <h1 id="rate-limiting">Rate Limiting</h1>
 
 <p>Guidebook enforces a global rate limit across all Open API endpoints. An account is allowed 10000 requests per day. If exceeded, any further requests will return a 429 response.</p>
+
+<p>To retrieve information on your rate limit and remaining request count, you can query the following endpoint:</p>
+
+<p><code class="prettyprint">GET https://builder.guidebook.com/open-api/v1.1/rate-limit/</code></p>
 <h1 id="guides">Guides</h1>
 
 <p>Many of the resources exposed by the Guidebook Open API relate to a class of objects called <code class="prettyprint">Guide</code>. <code class="prettyprint">Guide</code> objects are typically containers for the set of data related to an event like a conference. For example, if you were hosting a conference called, &ldquo;Programmer Summit 2017&rdquo; you would likely have one <code class="prettyprint">Guide</code> object that contained the schedule for the conference, a list of speakers for that conference, and a list of users who you expect to attend the conference.</p>
