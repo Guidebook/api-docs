@@ -176,6 +176,6 @@ You will only need to include the specific fields you are updating and not a ful
 
 ## Deleting an `Message`
 
-To delete a particular `Message`, issue a `DELETE` request to the url that points to the specific `Message` you'd like deleted.  Be very careful about deleting `Messages` that have been sent.  The delete operation only removes the `Message` on the Guidebook side, users will retain the `Messages` they have downloaded on their devices.
+To delete a particular `Message`, issue a `DELETE` request to the url that points to the specific `Message` you'd like deleted.  A `Message` that hasn't been sent yet is cancelled.  A sent `Message` is removed: it disappears from the app's inboxes and from this API, but a push notification already delivered stays on the device.
 
 `DELETE https://builder.guidebook.com/open-api/v1.1/messages/71/`

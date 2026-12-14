@@ -43,6 +43,7 @@ includes:
   - sponsors
   - inboxes
   - messages
+  - space_notifications
   - forms
   - question_sets
   - questions
